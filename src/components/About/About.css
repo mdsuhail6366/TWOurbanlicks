@@ -1,0 +1,65 @@
+.about {
+  background-color: var(--bg-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.uppercase-sub {
+  font-family: var(--font-body);
+  letter-spacing: 3px;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 1.125rem;
+}
+
+.about-image-wrapper {
+  position: relative;
+  height: 500px;
+  width: 100%;
+}
+
+.about-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 90%;
+  height: 90%;
+  background-image: url('/images/interior_dining_1779180009586.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 2;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.about-decoration {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 90%;
+  height: 90%;
+  border: 2px solid var(--accent-gold);
+  z-index: 1;
+  transform: translate(5%, 5%);
+}
